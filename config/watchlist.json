@@ -1,0 +1,64 @@
+{
+  "watchlist": [
+    {
+      "symbol": "HDFCBANK",
+      "exchange": "NSE",
+      "name": "HDFC Bank Ltd",
+      "sector": "Banking",
+      "template": "BANK_NBFC",
+      "horizon": "positional",
+      "conviction": "high",
+      "notes": "Core private banking compounder"
+    },
+    {
+      "symbol": "RELIANCE",
+      "exchange": "NSE",
+      "name": "Reliance Industries Ltd",
+      "sector": "Energy & Telecom",
+      "template": "NON_FINANCIAL",
+      "horizon": "swing",
+      "conviction": "high",
+      "notes": "Watch O2C + Jio + Retail triggers"
+    },
+    {
+      "symbol": "TCS",
+      "exchange": "NSE",
+      "name": "Tata Consultancy Services",
+      "sector": "IT",
+      "template": "NON_FINANCIAL",
+      "horizon": "positional",
+      "conviction": "high",
+      "notes": "Sensitive to US 10Y & USD/INR"
+    },
+    {
+      "symbol": "INFY",
+      "exchange": "NSE",
+      "name": "Infosys Ltd",
+      "sector": "IT",
+      "template": "NON_FINANCIAL",
+      "horizon": "swing",
+      "conviction": "medium",
+      "notes": "Watch deal pipeline & guidance"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "exchange": "NSE",
+      "name": "ICICI Bank Ltd",
+      "sector": "Banking",
+      "template": "BANK_NBFC",
+      "horizon": "positional",
+      "conviction": "high",
+      "notes": "Strong asset quality & ROA"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "exchange": "NSE",
+      "name": "Sun Pharmaceutical",
+      "sector": "Pharma",
+      "template": "NON_FINANCIAL",
+      "horizon": "swing",
+      "conviction": "medium",
+      "notes": "Specialty portfolio growth"
+    }
+  ]
+}

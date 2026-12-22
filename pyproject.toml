@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "india-advisory-desk"
+version = "0.1.0"
+description = "Strictly read-only Indian stock market advisory framework (chart patterns, fundamentals, backtesting, portfolio-aware sizing, React dashboard)."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+api = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "pydantic>=2.0.0",
+]
+data = [
+    "httpx>=0.27.0",
+    "yfinance>=0.2.40",
+    "feedparser>=6.0.11",
+    "pyyaml>=6.0",
+]
+brokers = [
+    "kiteconnect>=4.2.0",
+    "fyers-apiv3>=3.1.0",
+]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[project.scripts]
+advisory = "backend.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["backend*"]
